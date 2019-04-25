@@ -1,6 +1,6 @@
 
 ***
-Welcome to the G00358931-MobileApp wiki!
+Welcome to the G00358931-MobileApp wiki!<br>
 Please make sure you use ionic serve inside the ionic project directory<br><br>
 
 -This app is best designed to run on "http://localhost:8100/ionic-lab" <br>
