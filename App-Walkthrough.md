@@ -2,7 +2,7 @@
 ***
 Welcome to the G00358931-MobileApp wiki!
 
--This app is best designed to run on "http://localhost:8100/ionic-lab" 
+-This app is best designed to run on "http://localhost:8100/ionic-lab" <br>
 -This App will launch on the Pokemon Types page(home.html)
 -The user can set their favorite Pokemon Game by clicking "select favorite pokemon game" button where they can set it at the Favorite Game page. Which will display the Favorite Game on the Types page.
 -The user can Navigate through All the pages using the 3 buttons on the top of each Page.
